@@ -1,0 +1,23 @@
+7 May 2026
+
+The purpose of this project is to learn the basics of making a machine learning model.
+The goal of this project is to create an ML model using Python (tensorflow and numpy) that learns y = 2x
+This is a supervised learning regression model
+
+# input
+x
+
+# training dataset
+x = [1, 2, 3, 4, 5]
+y = [2, 4, 6, 8, 10]
+
+# terminal commands:
+deactivate
+rm -rf .venv
+rm -rf .vscode
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip setuptools wheel
+pip install --upgrade certifi
+pip install tensorflow-macos==2.12.0 tensorflow-metal==0.8.0 numpy
+pip uninstall jax jaxlib -y
