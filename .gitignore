@@ -2,4 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
-model_weights.weights.h5
+model.weights.h5
+
+test.py

@@ -15,8 +15,8 @@ model = tf.keras.Sequential([
 model.compile(optimizer='sgd', loss='mean_squared_error')
 
 # Load previous weights if they exist
-if os.path.exists('model_weights.weights.h5'):
-    model.load_weights('model_weights.weights.h5')
+if os.path.exists('model.weights.h5'):
+    model.load_weights('model.weights.h5')
     print("Model weights loaded successfully.")
 else:
     print("You're chopped")
@@ -27,7 +27,7 @@ for epoch in range(100):
     print("Training epoch: ", epoch)
 
 # Save the model weights
-model.save_weights('model_weights.weights.h5')
+model.save_weights('model.weights.h5')
 print("Model weights saved successfully.")
 
 # Test prediction
