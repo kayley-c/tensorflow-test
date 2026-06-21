@@ -3,5 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 model.weights.h5
+project.txt
 
 test.py
